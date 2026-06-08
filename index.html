@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>L'Astrée — Tinqueux | Présentation BIM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" id="accueil">
+    <nav class="nav">
+      <div class="brand">L'ASTRÉE <span>TINQUEUX</span></div>
+      <div class="links"><a href="#projet">Projet</a><a href="#bim">Maquette 3D</a><a href="#plans">Plans</a><a href="#galerie">Galerie</a></div>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">Requalification de l’ancienne école</p>
+      <h1>Une présentation web interactive pour explorer le projet.</h1>
+      <p class="subtitle">30 logements collectifs et intermédiaires — Avenue Paul Vaillant-Couturier / Rue Pasteur.</p>
+      <div class="cta"><a href="#bim" class="btn primary">Explorer la maquette</a><a href="#plans" class="btn">Voir les plans</a></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="projet" class="section intro">
+      <div><p class="eyebrow">Présentation</p><h2>Réhabilitation + construction neuve</h2></div>
+      <div class="intro-text">Le projet L’Astrée combine la conservation du bâtiment existant avec des extensions contemporaines. Le site sert de support de présentation : rendu, plans DCE, façades et maquette IFC centralisés au même endroit.</div>
+    </section>
+
+    <section class="stats">
+      <div><strong>30</strong><span>logements</span></div><div><strong>APD / DCE</strong><span>phase projet</span></div><div><strong>IFC</strong><span>maquette BIM</span></div><div><strong>QR</strong><span>accès mobile</span></div>
+    </section>
+
+    <section id="bim" class="section dark">
+      <div class="section-head"><p class="eyebrow">Maquette BIM</p><h2>Viewer IFC expérimental</h2><p>Le fichier IFC est intégré. Si le viewer ne charge pas selon l’hébergement, le bouton permet de télécharger la maquette.</p></div>
+      <div class="viewer-card">
+        <canvas id="ifc-canvas"></canvas>
+        <div id="viewer-msg">Chargement du viewer IFC…</div>
+      </div>
+      <a class="btn primary" href="assets/model/model.ifc" download>Télécharger l'IFC</a>
+    </section>
+
+    <section id="plans" class="section">
+      <div class="section-head"><p class="eyebrow">Documents</p><h2>Plans & façades</h2></div>
+      <div class="plans-grid">
+        <article><img src="assets/thumbs/DCE_07.1-BAT_D_-_SSOL_-_RDC_-_R+1.jpg"/><h3>BAT D — SSOL / RDC / R+1</h3><a href="assets/docs/DCE 07.1-BAT D - SSOL - RDC - R+1.pdf" target="_blank">Ouvrir le PDF</a></article>
+        <article><img src="assets/thumbs/DCE_03.2.1-PLAN_FACADES_EXTERIEURES.jpg"/><h3>Façades extérieures</h3><a href="assets/docs/DCE 03.2.1-PLAN FACADES EXTERIEURES.pdf" target="_blank">Ouvrir le PDF</a></article>
+        <article><img src="assets/thumbs/DCE_03.2.2-PLAN_FACADES_INTERIEURES.jpg"/><h3>Façades intérieures</h3><a href="assets/docs/DCE 03.2.2-PLAN FACADES INTERIEURES.pdf" target="_blank">Ouvrir le PDF</a></article>
+        <article class="no-thumb"><h3>BAT D — R+2 / Toiture</h3><p>Plan niveau R+2 et toiture du bâtiment D.</p><a href="assets/docs/DCE 07.2-BAT D - R+2 - TOIT.pdf" target="_blank">Ouvrir le PDF</a></article>
+        <article class="no-thumb"><h3>BAT D — Façades</h3><p>Élévations et repérages de menuiseries.</p><a href="assets/docs/DCE 07.3-BAT D - FACADES.pdf" target="_blank">Ouvrir le PDF</a></article>
+      </div>
+    </section>
+
+    <section id="galerie" class="section gallery">
+      <div><p class="eyebrow">Rendu</p><h2>Vue perspective du projet</h2></div>
+      <img src="assets/cover.jpg" alt="Rendu du projet L'Astrée" />
+    </section>
+  </main>
+
+  <footer>Site test — Projet L'Astrée, Tinqueux.</footer>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
