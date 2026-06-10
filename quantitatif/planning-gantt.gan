@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2026-06-06" view-index="0" gantt-divider-location="822" resource-divider-location="300" version="3.3.3320" locale="fr_FR">
+    <description/>
+    <view zooming-state="default:0" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="460" order="0"/>
+        <field id="tpd15" name="Notes" width="20" order="1"/>
+        <field id="tpd6" name="Durée" width="194" order="1"/>
+        <field id="tpd4" name="Date de début" width="83" order="2"/>
+        <field id="tpd5" name="Date de fin" width="84" order="3"/>
+        <option id="taskLabelDown" value=""/>
+        <option id="taskLabelRight" value="length"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <timeline><![CDATA[21]]></timeline>
+        <option id="color.recent"><![CDATA[#ccccff #666600 #00ffcc #f4f4f4 #33ff66 #ff0000]]></option>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="210" order="0"/>
+        <field id="1" name="Rôle par défaut" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars base-id="fr">
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="true"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+        <date year="" month="1" date="1" type="HOLIDAY"><![CDATA[1er janvier]]></date>
+        <date year="" month="5" date="1" type="HOLIDAY"><![CDATA[1er mai]]></date>
+        <date year="" month="5" date="8" type="HOLIDAY"><![CDATA[8 mai]]></date>
+        <date year="" month="7" date="14" type="HOLIDAY"><![CDATA[14 juillet]]></date>
+        <date year="" month="8" date="15" type="HOLIDAY"/>
+        <date year="" month="11" date="1" type="HOLIDAY"><![CDATA[Toussaint]]></date>
+        <date year="" month="11" date="11" type="HOLIDAY"><![CDATA[11 novembre]]></date>
+        <date year="" month="12" date="25" type="HOLIDAY"><![CDATA[Jour de Noël]]></date>
+        <date year="" month="8" date="5" type="HOLIDAY"/>
+        <date year="" month="8" date="6" type="HOLIDAY"/>
+        <date year="" month="8" date="7" type="HOLIDAY"/>
+        <date year="" month="8" date="8" type="HOLIDAY"/>
+        <date year="" month="8" date="9" type="HOLIDAY"/>
+        <date year="" month="8" date="10" type="HOLIDAY"/>
+        <date year="" month="8" date="11" type="HOLIDAY"/>
+        <date year="" month="8" date="12" type="HOLIDAY"/>
+        <date year="" month="8" date="13" type="HOLIDAY"/>
+        <date year="" month="8" date="14" type="HOLIDAY"/>
+        <date year="" month="8" date="16" type="HOLIDAY"/>
+        <date year="" month="8" date="17" type="HOLIDAY"/>
+        <date year="" month="8" date="18" type="HOLIDAY"/>
+        <date year="2015" month="4" date="6" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2015" month="5" date="14" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2015" month="5" date="25" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2016" month="3" date="28" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2016" month="5" date="5" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2016" month="5" date="16" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2017" month="4" date="17" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2017" month="5" date="25" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2017" month="6" date="5" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2018" month="4" date="2" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2018" month="5" date="10" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2018" month="5" date="21" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2019" month="4" date="22" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2019" month="5" date="30" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2019" month="6" date="10" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2020" month="4" date="13" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2020" month="5" date="21" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2020" month="6" date="1" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2021" month="4" date="5" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2021" month="5" date="13" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2021" month="5" date="24" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2022" month="4" date="18" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2022" month="5" date="26" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2022" month="6" date="6" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2023" month="4" date="10" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2023" month="5" date="18" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2023" month="5" date="29" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2024" month="4" date="1" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2024" month="5" date="9" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2024" month="5" date="20" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+        <date year="2025" month="4" date="21" type="HOLIDAY"><![CDATA[Lundi de Pâques]]></date>
+        <date year="2025" month="5" date="29" type="HOLIDAY"><![CDATA[Ascension]]></date>
+        <date year="2025" month="6" date="9" type="HOLIDAY"><![CDATA[Lundi de Pentecôte]]></date>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="20" uid="dd70b848571746d789f853e8cdd1a00d" name="Travaux de réhabilitation" meeting="false" start="2026-06-08" duration="13" complete="0" expand="true">
+            <task id="21" uid="cd4c1143c14146388ac26fa528465a63" name="BAT D" color="#ccccff" shape="1,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0" meeting="false" start="2026-06-08" duration="13" complete="0" expand="true">
+                <task id="31" uid="6939e9ee69a545fdb0a1a40e15716742" name="LOT 1 - GO" color="#ff0000" meeting="false" start="2026-06-08" duration="13" complete="0" expand="true">
+                    <task id="242" uid="c6806ae5656947969f7ffb82eb88e765" name="Dépose des menuiseries" meeting="false" start="2026-06-08" duration="4" complete="0" expand="true">
+                        <depend id="11" type="2" difference="0" hardness="Strong"/>
+                        <depend id="240" type="2" difference="0" hardness="Strong"/>
+                        <depend id="246" type="2" difference="0" hardness="Strong"/>
+                    </task>
+                    <task id="11" uid="b012fdee468a402b9a58b24ddf9d794e" name="Démolition des allèges et remplissage des ouvertures existantes" meeting="false" start="2026-06-12" duration="6" complete="0" expand="true"/>
+                    <task id="240" uid="5af854fe91d24c1c87fc162a2baa4c00" name="Démolition souche de cheminée" meeting="false" start="2026-06-12" duration="6" complete="0" expand="true"/>
+                    <task id="246" uid="18bca5db83f046f694ecdc46019930a1" name="Dépose de toiture" meeting="false" start="2026-06-12" duration="1" complete="0" expand="true"/>
+                    <task id="244" uid="ebf07ebe789d454d81fc6e6b47e4d511" name="Nivellement et compactage des sols" meeting="false" start="2026-06-08" duration="1" complete="0" expand="true">
+                        <depend id="245" type="2" difference="0" hardness="Strong"/>
+                    </task>
+                    <task id="245" uid="36d0e18a1c814818899f37454dc4a77e" name="Fouille en puits" meeting="false" start="2026-06-09" duration="1" complete="0" expand="true">
+                        <depend id="32" type="2" difference="0" hardness="Strong"/>
+                    </task>
+                    <task id="32" uid="6bf46b067f724c61bdbf16b91aa373a3" name="Réalisation massif béton isolés 80x80x80ht" meeting="false" start="2026-06-10" duration="1" complete="0" expand="true">
+                        <depend id="243" type="2" difference="0" hardness="Strong"/>
+                    </task>
+                    <task id="243" uid="588916ab40e64c3c898da6bab164ad43" name="Coulage dallage des terrasses" meeting="false" start="2026-06-11" duration="9" complete="0" expand="true">
+                        <depend id="239" type="2" difference="0" hardness="Strong"/>
+                    </task>
+                    <task id="239" uid="59684ce5efe7403687f99b1394ce8f98" name="Montage balcons métalliques" meeting="false" start="2026-06-20" duration="1" complete="0" expand="true"/>
+                </task>
+            </task>
+        </task>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>

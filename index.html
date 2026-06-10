@@ -3,60 +3,138 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>L'Astrée — Tinqueux | Présentation BIM</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>L’Astrée — Projet BIM</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <header class="hero" id="accueil">
-    <nav class="nav">
-      <div class="brand">L'ASTRÉE <span>TINQUEUX</span></div>
-      <div class="links"><a href="#projet">Projet</a><a href="#bim">Maquette 3D</a><a href="#plans">Plans</a><a href="#galerie">Galerie</a></div>
+  <header class="nav">
+    <a class="brand" href="#accueil">L’ASTRÉE <span>TINQUEUX</span></a>
+    <nav>
+      <a href="#projet">Projet</a>
+      <a href="#viewer">Maquette IFC</a>
+      <a href="#plans">Plans</a>
+      <a href="#quantitatif">Quantitatif</a>
+      <a href="#videos">Vidéos</a>
+      <a href="#downloads">Téléchargements</a>
     </nav>
-    <div class="hero-content">
-      <p class="eyebrow">Requalification de l’ancienne école</p>
-      <h1>Une présentation web interactive pour explorer le projet.</h1>
-      <p class="subtitle">30 logements collectifs et intermédiaires — Avenue Paul Vaillant-Couturier / Rue Pasteur.</p>
-      <div class="cta"><a href="#bim" class="btn primary">Explorer la maquette</a><a href="#plans" class="btn">Voir les plans</a></div>
-    </div>
   </header>
 
   <main>
-    <section id="projet" class="section intro">
-      <div><p class="eyebrow">Présentation</p><h2>Réhabilitation + construction neuve</h2></div>
-      <div class="intro-text">Le projet L’Astrée combine la conservation du bâtiment existant avec des extensions contemporaines. Le site sert de support de présentation : rendu, plans DCE, façades et maquette IFC centralisés au même endroit.</div>
-    </section>
-
-    <section class="stats">
-      <div><strong>30</strong><span>logements</span></div><div><strong>APD / DCE</strong><span>phase projet</span></div><div><strong>IFC</strong><span>maquette BIM</span></div><div><strong>QR</strong><span>accès mobile</span></div>
-    </section>
-
-    <section id="bim" class="section dark">
-      <div class="section-head"><p class="eyebrow">Maquette BIM</p><h2>Viewer IFC expérimental</h2><p>Le fichier IFC est intégré. Si le viewer ne charge pas selon l’hébergement, le bouton permet de télécharger la maquette.</p></div>
-      <div class="viewer-card">
-        <canvas id="ifc-canvas"></canvas>
-        <div id="viewer-msg">Chargement du viewer IFC…</div>
+    <section id="accueil" class="hero">
+      <img src="images/cover.png" alt="Rendu extérieur du projet L’Astrée" />
+      <div class="heroOverlay"></div>
+      <div class="heroContent">
+        <p class="eyebrow">Projet de synthèse BIM — CNAM</p>
+        <h1>L’Astrée</h1>
+        <p>Requalification de l’ancienne école de Tinqueux en 30 logements collectifs et intermédiaires.</p>
+        <div class="actions">
+          <a class="btn primary" href="#viewer">Explorer la maquette</a>
+          <a class="btn" href="#plans">Voir les livrables</a>
+        </div>
       </div>
-      <a class="btn primary" href="assets/model/model.ifc" download>Télécharger l'IFC</a>
+    </section>
+
+    <section id="projet" class="section grid2">
+      <div>
+        <p class="eyebrow">Présentation</p>
+        <h2>Un projet APD structuré autour d’une démarche BIM.</h2>
+        <p>Le projet porte sur la requalification de l’ancienne école située au 2 rue Pasteur à Tinqueux. L’étude concerne principalement le bâtiment D, la parcelle et les aménagements extérieurs associés.</p>
+        <p>Le site regroupe les livrables principaux : convention BIM, maquette IFC, pièces graphiques, quantitatifs, planning 4D/5D, vidéos et supports de présentation.</p>
+      </div>
+      <div class="stats">
+        <article><strong>30</strong><span>logements</span></article>
+        <article><strong>APD</strong><span>phase projet</span></article>
+        <article><strong>IFC</strong><span>maquette numérique</span></article>
+        <article><strong>4D/5D</strong><span>planning & coûts</span></article>
+      </div>
+    </section>
+
+    <section id="viewer" class="section darkBlock">
+      <div class="sectionHead">
+        <div>
+          <p class="eyebrow">01 — Maquette numérique</p>
+          <h2>Viewer IFC</h2>
+          <p>Premier chargement parfois long : la maquette fait environ 80 Mo.</p>
+        </div>
+        <div class="actions small">
+          <button id="loadIfc" class="btn primary">Charger l’IFC</button>
+          <button id="resetCamera" class="btn">Recentrer</button>
+          <a class="btn" href="bim/maquette.ifc" download>Télécharger l’IFC</a>
+        </div>
+      </div>
+      <div class="viewerShell">
+        <canvas id="ifcCanvas"></canvas>
+        <div id="viewerMessage" class="viewerMessage">Clique sur “Charger l’IFC”.</div>
+      </div>
     </section>
 
     <section id="plans" class="section">
-      <div class="section-head"><p class="eyebrow">Documents</p><h2>Plans & façades</h2></div>
-      <div class="plans-grid">
-        <article><img src="assets/thumbs/DCE_07.1-BAT_D_-_SSOL_-_RDC_-_R+1.jpg"/><h3>BAT D — SSOL / RDC / R+1</h3><a href="assets/docs/DCE 07.1-BAT D - SSOL - RDC - R+1.pdf" target="_blank">Ouvrir le PDF</a></article>
-        <article><img src="assets/thumbs/DCE_03.2.1-PLAN_FACADES_EXTERIEURES.jpg"/><h3>Façades extérieures</h3><a href="assets/docs/DCE 03.2.1-PLAN FACADES EXTERIEURES.pdf" target="_blank">Ouvrir le PDF</a></article>
-        <article><img src="assets/thumbs/DCE_03.2.2-PLAN_FACADES_INTERIEURES.jpg"/><h3>Façades intérieures</h3><a href="assets/docs/DCE 03.2.2-PLAN FACADES INTERIEURES.pdf" target="_blank">Ouvrir le PDF</a></article>
-        <article class="no-thumb"><h3>BAT D — R+2 / Toiture</h3><p>Plan niveau R+2 et toiture du bâtiment D.</p><a href="assets/docs/DCE 07.2-BAT D - R+2 - TOIT.pdf" target="_blank">Ouvrir le PDF</a></article>
-        <article class="no-thumb"><h3>BAT D — Façades</h3><p>Élévations et repérages de menuiseries.</p><a href="assets/docs/DCE 07.3-BAT D - FACADES.pdf" target="_blank">Ouvrir le PDF</a></article>
+      <div class="sectionHead">
+        <div>
+          <p class="eyebrow">02 — Pièces graphiques</p>
+          <h2>Plans, coupes et détails</h2>
+        </div>
+      </div>
+      <div class="cards">
+        <a class="card" href="plans/plan-rdc.pdf" target="_blank"><img src="plans/plan-rdc-preview.jpg"><h3>Plan RDC</h3><p>Plan architectural et surfaces.</p></a>
+        <a class="card" href="plans/coupe-bb-d003-t5.pdf" target="_blank"><img src="plans/coupe-bb-d003-t5-preview.jpg"><h3>Coupe BB — D003 T5</h3><p>Coupe logement duplex.</p></a>
+        <a class="card" href="plans/detail-balcon-d102-t4.pdf" target="_blank"><img src="plans/detail-balcon-d102-t4-preview.jpg"><h3>Détail balcon</h3><p>Détail technique façade / balcon.</p></a>
+        <a class="card" href="plans/plan-vente-d102-t4.pdf" target="_blank"><img src="plans/plan-vente-d102-t4-preview.jpg"><h3>Plan de vente D102</h3><p>Logement D102 — T4.</p></a>
+        <article class="card placeholder"><h3>Poster A0</h3><p>À intégrer quand il sera finalisé.</p></article>
       </div>
     </section>
 
-    <section id="galerie" class="section gallery">
-      <div><p class="eyebrow">Rendu</p><h2>Vue perspective du projet</h2></div>
-      <img src="assets/cover.jpg" alt="Rendu du projet L'Astrée" />
+    <section id="quantitatif" class="section alt">
+      <div class="sectionHead">
+        <div>
+          <p class="eyebrow">03 — Quantitatif / Chiffrage / Planning</p>
+          <h2>Extraction des quantités et données économiques</h2>
+        </div>
+      </div>
+      <div class="cards metrics">
+        <article class="metric"><strong>12</strong><span>massifs béton</span><p>Volume total fondations : 6,14 m³.</p></article>
+        <article class="metric"><strong>7,02 m³</strong><span>excavation</span><p>Nivellement et compactage des sols.</p></article>
+        <article class="metric"><strong>150,77 €</strong><span>prix unitaire</span><p>Semelle de fondation en béton massif.</p></article>
+      </div>
+      <div class="pricePanel">
+        <img src="quantitatif/sous-detail-prix-massif-beton.png" alt="Sous détail de prix massif béton" />
+      </div>
+    </section>
+
+    <section id="videos" class="section">
+      <div class="sectionHead">
+        <div>
+          <p class="eyebrow">04/05 — Communication</p>
+          <h2>Vidéos 4D/5D et Twinmotion</h2>
+        </div>
+      </div>
+      <div class="videoGrid">
+        <article>
+          <h3>Planning 4D / 5D</h3>
+          <video controls preload="metadata" src="videos/planning-4d-5d.mp4"></video>
+        </article>
+        <article class="videoPlaceholder"><h3>Vidéo appartement Twinmotion</h3><p>À remplacer par <code>videos/twinmotion-appartement.mp4</code></p></article>
+        <article class="videoPlaceholder"><h3>Vidéo extérieure Twinmotion</h3><p>À remplacer par <code>videos/twinmotion-exterieur.mp4</code></p></article>
+      </div>
+    </section>
+
+    <section id="downloads" class="section darkBlock">
+      <p class="eyebrow">Téléchargements</p>
+      <h2>Dossier de rendu</h2>
+      <div class="downloadGrid">
+        <a href="docs/convention-bim.pdf" target="_blank">Convention BIM</a>
+        <a href="docs/guide-directives-bim.pdf" target="_blank">Guide directives BIM</a>
+        <a href="bim/maquette.ifc" download>Maquette IFC</a>
+        <a href="quantitatif/dsu-pu-tu.xlsx" download>DSU / PU / TU</a>
+        <a href="quantitatif/planning-gantt.csv" download>Planning Gantt CSV</a>
+        <a href="quantitatif/planning-gantt.gan" download>Planning Gantt GAN</a>
+        <a href="quantitatif/nomenclature-fondations.txt" target="_blank">Nomenclature fondations</a>
+        <a href="quantitatif/quantitatif-terrassement.txt" target="_blank">Quantitatif terrassement</a>
+      </div>
     </section>
   </main>
 
-  <footer>Site test — Projet L'Astrée, Tinqueux.</footer>
-  <script type="module" src="script.js"></script>
+  <footer>Projet L’Astrée — Licence Génie Civil BIM — CNAM Nouvelle-Aquitaine</footer>
+  <script type="module" src="assets/js/viewer.js"></script>
 </body>
 </html>
